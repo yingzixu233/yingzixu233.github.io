@@ -108,12 +108,16 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:#fff}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,64px)}
 .about p{margin:0 0 1em;max-width:40em}
 .about .big{font-size:clamp(19px,1.8vw,22px);line-height:1.45;font-weight:500}
+.me{width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin-top:28px}
 .about em{font-style:normal;color:var(--heat);font-weight:600}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.me{max-width:240px;margin-top:8px}}
 </style>
 <section class="band about" id="about">
  <div class="wrap">
-  <h2>From building sites to learning machines</h2>
+  <div>
+   <h2>From building sites to learning machines</h2>
+   <img class="me" src="assets/portrait.jpg" alt="Portrait of Yingzi Xu" width="465" height="581">
+  </div>
   <div>
    <p class="big">My path into research started with buildings, not code. Studying engineering management in Nanjing, I learned how a building is costed, scheduled and assembled, and BIM competitions showed me that a single digital model can hold all of that at once.</p>
    <p>At TU Munich I moved to the numerical side: finite elements, isogeometric analysis, structural optimization, and machine learning for mechanics, which I later taught as a teaching assistant. My master's thesis turned building models into graphs, so that a program could recognise when one apartment is a rotated or mirrored copy of another and reuse a designer's layout across a whole building.</p>
